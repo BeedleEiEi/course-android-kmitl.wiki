@@ -7,3 +7,7 @@ View : ส่วนแสดงข้อมูลที่มีการเป�
 Controller : ส่วนควบคุม . action event ซึ่งควบคุม view ด้วยเช่นกัน
 --------------
 String ใน Android Studio เมื่อมีการใช้งาน String ควรเก็บไว้ที่ @string/resource เพื่อเก็บค่าไว้ที่เดียวเมื่อมีการเปลี่ยนแปลงจะได้ง่าย
+--------------
+awesome android UI
+Android Arsenal
+--------------
