@@ -11,3 +11,8 @@ String ใน Android Studio เมื่อมีการใช้งาน St
 awesome android UI
 Android Arsenal
 --------------
+งาน
+* สามารถวาด Dot ได้แบบ Workshop
+* สามารถลบ Dot แต่ละันได้
+* สามารถลบ Dot ทั้งหมดได้
+* เขียน Wiki ในหน้า Lb03 เพื่ออธิบายสิ่งที่ได้เรียนรู้และทำ workshop
