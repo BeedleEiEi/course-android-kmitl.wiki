@@ -1,5 +1,9 @@
 MVC
+-----------
+Android Architecture เป็น Single Thread (Main Thread)
+Main Thread มี blocking operation อาจทำให้รอใช้นาน จึงพัฒนามาใช้เป็น Blackground Thread ให้ทำงานเบื้องหลังได้
 Model : ส่วนแสดง Data, Database
 View : ส่วนแสดงข้อมูลที่มีการเปลี่ยนแปลง Extend มาจาก View class
 Controller : ส่วนควบคุม . action event ซึ่งควบคุม view ด้วยเช่นกัน
 --------------
+String ใน Android Studio เมื่อมีการใช้งาน String ควรเก็บไว้ที่ @string/resource เพื่อเก็บค่าไว้ที่เดียวเมื่อมีการเปลี่ยนแปลงจะได้ง่าย
