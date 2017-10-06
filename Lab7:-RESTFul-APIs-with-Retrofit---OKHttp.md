@@ -25,3 +25,8 @@
  maven { url 'https://maven.google.com' }
  }
 } ` ลงใน build.gradle ของ project เพื่อให้โหลด Library จาก Google ได้
+
+compile 'com.github.bumptech.glide:glide:4.1.1'
+annotationProcessor 'com.github.bumptech.glide:compiler:4.1.1' 
+
+Dependencies สองตัวนี้ช่วยให้ดึงรูปภาพมาได้
