@@ -11,4 +11,4 @@
 
 • Fast Android Networking
 ***
-
+ใช้ JSON ในการจัดเก็บ เพราะอ่านง่าย เก็บเป็น Key Value
