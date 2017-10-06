@@ -24,4 +24,4 @@
  mavenCentral()
  maven { url 'https://maven.google.com' }
  }
-} ` ลงใน build.gradle ของ project
+} ` ลงใน build.gradle ของ project เพื่อให้โหลด Library ได้
