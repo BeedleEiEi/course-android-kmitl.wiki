@@ -30,3 +30,17 @@ compile 'com.github.bumptech.glide:glide:4.1.1'
 annotationProcessor 'com.github.bumptech.glide:compiler:4.1.1' 
 
 Dependencies สองตัวนี้ช่วยให้ดึงรูปภาพมาได้
+
+
+***
+Recycler View ใช้ช่วยจัดกริดได้
+ประกอบด้วย
+1. RecyclerView
+3. Adapter 
+2. ItemView 
+
+การบ้าน กดปุ่มทำเป็น List สลับกับ grid
+List : เป้นแนวตั้งดังนั้นมีคอมเม้นข้อความ like, comment แสดง
+Grid แสดงภาพปกติ : เพิ่มเลข จำนวน like , comment บนภาพทับไปเลย
+
+เปลี่ยน User ได้ ! ทำปุ่ม
